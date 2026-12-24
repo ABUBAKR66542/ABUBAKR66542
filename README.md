@@ -77,4 +77,11 @@ A Python automation tool that organizes files by extension and handles duplicate
 
 ## 🤝 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ABUBAKR66542)
+<p align="center">
+  <a href="https://www.linkedin.com/in/abubakr-nabil-81b704422/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/ABUBAKR66542">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
